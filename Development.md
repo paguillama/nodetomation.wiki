@@ -1,4 +1,3 @@
-## Development
 ### Main grunt tasks
 - `server` - lint, build and serve
 - `server:docs` - generate and serve frontend documentation

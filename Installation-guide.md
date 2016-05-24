@@ -1,4 +1,3 @@
-## Install
 ### Development Setup
 #### Install Node.js
 Check [the Node.js download page](https://nodejs.org/en/download) to install it, or use [nvm](https://github.com/creationix/nvm) ([nvm-windows](https://github.com/coreybutler/nvm-windows) for Windows OS) to manage your Node.js versions easy.
