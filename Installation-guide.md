@@ -49,8 +49,9 @@ Check [this article](https://learn.adafruit.com/node-embedded-development/instal
 2. `sudo mkdir nodetomation`
 3. `chown pi nodetomation` // Replacing `pi` with your username if you want to avoid using the default one
 4. `git clone https://github.com/paguillama/nodetomation.git`
-5. `git checkout tags/versionNumber` // Replacing `versionNumber` with the version you want to install
-6. `npm install --production`
+5. `cd nodetomation`
+6. `git checkout tags/versionNumber` // Replacing `versionNumber` with the version you want to install
+7. `npm install --production`
 
 #### Pm2 setup
 1. Run `npm install pm2 -g` // Probably you have to run it with `sudo`.
