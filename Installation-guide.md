@@ -19,7 +19,7 @@ If you are not sure if your board already has Standard Firmata on it you can fol
 
 ### Production Setup
 #### OS
-Nodetomation will support every [Johnny-Five platform](http://johnny-five.io/platform-support/), but by now we target the [Raspbian](https://www.raspberrypi.org/downloads/raspbian) distribution with just one Arduino board.
+Nodetomation will support every [Johnny-Five platform](http://johnny-five.io/platform-support/), but for now we target the [Raspbian](https://www.raspberrypi.org/downloads/raspbian) distribution with just one Arduino board.
 
 [This guide](https://www.raspberrypi.org/documentation/installation) will help you on installing it. You will also want to check [this article](http://elinux.org/RPi_raspi-config#expand_rootfs_-_Expand_root_partition_to_fill_SD_card) to expand your file system to fill the SD card.
 
@@ -37,9 +37,12 @@ Once installed:
 Check [this article](https://learn.adafruit.com/node-embedded-development/installing-node-dot-js) to install Node.js in your Raspberry Pi.
 
 #### Install MongoDB
-1. `git clone https://github.com/svvitale/mongo4pi`
-2. `./mongo4pi/install.sh`
-3. `rm -rf mongo4pi/`
+1. `apt-get install git`
+2. `git clone https://github.com/svvitale/mongo4pi`
+3. `cd mongo4pi`
+4. `./install.sh`
+5. `cd ..`
+6. `rm -rf mongo4pi/`
 
 #### Clone Nodetomation and install its dependencies
 1. `cd /opt`
