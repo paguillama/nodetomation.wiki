@@ -51,7 +51,7 @@ Check [this article](https://learn.adafruit.com/node-embedded-development/instal
 4. `git clone https://github.com/paguillama/nodetomation.git`
 5. `cd nodetomation`
 6. `git checkout tags/versionNumber` // Replacing `versionNumber` with the version you want to install
-7. As Minibian doesn't have the `make` command installed as default and `node-gyp` uses it, run `apt-get install build-essential` to install it if you use this OS.
+7. As Minibian doesn't include the `make` command by default and `node-gyp` uses it, run `apt-get install build-essential` to install it if you use this OS.
 8. `npm install --production`
 
 #### Pm2 setup
